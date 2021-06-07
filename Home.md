@@ -7,8 +7,8 @@
 |-----|-----|-----|-----|-----|
 | 1 | Aditya Nellikeri | 01fe20bcs143 | 1204 | 8310324697 |
 | 2 | Manvanth B S | 01fe20bcs223 | 1220 |  |
-| 3 | Anjali T | 01fe20bec208 | 1247 |  |
-| 4 | Nuthankumar Naik | 01fe20bec127 | 1236 |  |
+| 3 | Nuthankumar Naik | 01fe20bec127 | 1236 |  |
+| 4 | Anjali T | 01fe20bec208 | 1247 |  |
 | 5 | Bhargav Naik | 01fe20bee059 | 1267 |  |
 
 
