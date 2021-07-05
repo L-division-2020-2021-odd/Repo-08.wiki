@@ -9,8 +9,8 @@
 |    |               | 3. | Arm | | | | |
 |    |               | 4. | Holding frame(sticks) | Acrylic sheet | | 1 | |
 |    |               | 5. | Servo motor | | | 1 | |
-|    |               | 6. | | | | | |
-|    |               | 7. | | | | | |
+|    |               | 6. | Nuts | Steel | | | |
+|    |               | 7. | Bolts | Steel | | | |
 | 3. | Indication unit and casing | 1. | LED | ------ | 5mm LED | 3 | ------ |
 |    |                | 2. | Buzzer | Plastic | Pin Pitch: 6mm, Body Size : 12 x 8mm | 1 | ------ |
 |    |                | 3. | Foam boards | ------ | Size: 12 x 10 inches, thickness is approx. 0.75 inches | 6 | ------ |
