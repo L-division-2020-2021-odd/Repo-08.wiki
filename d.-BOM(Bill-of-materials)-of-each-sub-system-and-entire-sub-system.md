@@ -23,3 +23,24 @@
 | | | 3. | Wires | ------ | Jump wires | 40 | 
 
 ## ENTIRE SUB-SYSTEM
+## 4.0 BILL OF MATERIALS 
+| SL.NO | COMPONENTS | TYPE OF MATERIAL| SPECIFICATION |  QUANTITY |
+|-------|------------|-----------------|---------------|-----------|
+| 1. | Remote | ------ | Serial No:5030035 | 1 |
+| 2. | IR Sensor | ------ | Board size: 3.1CM * 1.5CM. | 1 |
+| 3. | Bolts | Steel | M10 | 18 |
+| 4. | Sticks | Wood | 5A type | 2 |
+| 5. | Clamp | Steel | 7 inch | 1 |
+| 6. | Arm | Acrylic and foam board | 40 * 4-inch, thickness 6mm(acrylic) 7 * 7-inch, 1 inch thickness.2 * 2 inch, 2inch thickness (foam board) | 2 | 
+| 7. | Holding frame(sticks) | Acrylic sheet | 6 * 1 inches, thickness 6mm | 1 | 
+| 8. | Servo motor | ------ | ------ | 1 |
+| 9. | Nuts | Steel | M10, M5 and M3 | 10, 4 and 2 respectively  |
+| 10. | Bolts | Steel | M10, M5, M3 and M2 | 4, 1, 4 and 2 respectively | 
+| 11. | LED | ------ | 5mm LED | 3 | 
+| 12. | Buzzer | Plastic | Pin Pitch: 6mm, Body Size : 12 * 8mm | 1 | 
+| 13. | Foam boards | ------ | Size: 12 * 10 inches, thickness is approx. 0.75 inches | 6 |
+| 14. | Hinges | Stainless Steel | 1.5 by 1 inch | 2 | 
+| 15. | Bolts | Steel | M10 and M5 | 10 and 8 respectively | 
+| 16. | Arduino | ------ | UNO | 1 | 
+| 17. | Breadboard | ------ | ------- | 1 | 
+| 18. | Wires | ------ | Jump wires | 40 | 
