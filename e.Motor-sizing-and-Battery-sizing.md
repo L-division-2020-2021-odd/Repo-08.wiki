@@ -1,4 +1,4 @@
-# 1. MOTOR SIZING :
+# 4.5.1 MOTOR SIZING :
 * Diameter of the Shaft =1.264inch =**3.21cm**
 * Mass of the material on the Motor : 
   1. Density of the Acrylic sheet =**1.185gm/cubic cm**
@@ -15,7 +15,7 @@
 
 ***
 
-# 2. BATTERY SIZING :  
+# 4.5.2 BATTERY SIZING :  
   ## a)For one Battery unit : 
 
 |Sl. No|Electronic material|Current required|Voltage|Quantity|Total consumption|
