@@ -1,6 +1,6 @@
 
 ## 4.4.1 BILL OF MATERIALS 
-## SUB-SYSTEM:
+### SUB-SYSTEM:
 | SL.NO | SUB-SYSTEM | SL.NO | COMPONENTS | TYPE OF MATERIAL| SPECIFICATION |  QUANTITY |
 |-------|------------|-------|------------|-----------------|---------------|-----------|
 | 1. | Interface unit | 1. | Remote | ------ | Serial No:5030035 | 1 | 
@@ -23,7 +23,7 @@
 | | | 3. | Wires | ------ | Jump wires | 40 | 
 
 ## 4.4.2 ENTIRE SUB-SYSTEM
-## BILL OF MATERIALS 
+### BILL OF MATERIALS 
 | SL.NO | COMPONENTS | TYPE OF MATERIAL| SPECIFICATION |  QUANTITY |
 |-------|------------|-----------------|---------------|-----------|
 | 1. | Remote | ------ | Serial No:5030035 | 1 |
