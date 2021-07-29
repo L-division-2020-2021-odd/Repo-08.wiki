@@ -5,3 +5,6 @@
 ![](https://imgur.com/qmyGlpr.png)
 ### 2.3 Interface unit circuit
 ![](https://imgur.com/vvQ9DG8.png)
+
+# Entire system circuit diagram
+![](https://imgur.com/MXA9I9m.png)
