@@ -1,5 +1,5 @@
 
-## 4.0 BILL OF MATERIALS 
+## 4.4.1 BILL OF MATERIALS 
 ## SUB-SYSTEM:
 | SL.NO | SUB-SYSTEM | SL.NO | COMPONENTS | TYPE OF MATERIAL| SPECIFICATION |  QUANTITY |
 |-------|------------|-------|------------|-----------------|---------------|-----------|
@@ -22,8 +22,8 @@
 | | | 2. | Breadboard | ------ | ------- | 1 | 
 | | | 3. | Wires | ------ | Jump wires | 40 | 
 
-## ENTIRE SUB-SYSTEM
-## 4.0 BILL OF MATERIALS 
+## 4.4.2 ENTIRE SUB-SYSTEM
+## BILL OF MATERIALS 
 | SL.NO | COMPONENTS | TYPE OF MATERIAL| SPECIFICATION |  QUANTITY |
 |-------|------------|-----------------|---------------|-----------|
 | 1. | Remote | ------ | Serial No:5030035 | 1 |
